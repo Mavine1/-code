@@ -2,4 +2,4 @@ from django.http import HttpResponse
 
 def home(request):
     return HttpResponse('Hello Django')
-// Contribution: 2021-08-14 00:04
+// Contribution: 2021-08-21 00:07
